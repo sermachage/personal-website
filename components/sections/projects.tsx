@@ -2,7 +2,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
-import Navbar from "../Navbar";
 import { ChevronLeft, ChevronRight, ExternalLink, Github } from "lucide-react";
 import React from "react";
 
@@ -156,29 +155,27 @@ export default function Projects() {
   };
 
   return (
-    <>
-      <Navbar />
-      <section
-        id="projects"
-        className="relative min-h-screen flex flex-col justify-center px-6 py-32 lg:px-12 xl:px-20 2xl:px-32"
-      >
-        <div className="w-full max-w-[1600px] mx-auto">
-          {/* Section Header */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="mb-16 lg:mb-20"
-          >
-            <div className="flex items-center gap-4 mb-6">
-              <span className="text-green-400 text-lg font-mono font-semibold">02.</span>
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold text-white">
-                Recent Projects
-              </h2>
-              <div className="flex-1 h-px bg-gray-800 ml-6"></div>
-            </div>
-          </motion.div>
+    <section
+      id="projects"
+      className="relative min-h-screen flex flex-col justify-center px-6 py-32 lg:px-12 xl:px-20 2xl:px-32"
+    >
+      <div className="w-full max-w-[1600px] mx-auto">
+        {/* Section Header */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="mb-16 lg:mb-20"
+        >
+          <div className="flex items-center gap-4 mb-6">
+            <span className="text-green-400 text-lg font-mono font-semibold">02.</span>
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold text-white">
+              Recent Projects
+            </h2>
+            <div className="flex-1 h-px bg-gray-800 ml-6"></div>
+          </div>
+        </motion.div>
 
           {/* Projects Carousel */}
           <div
@@ -382,16 +379,15 @@ export default function Projects() {
             </motion.div>
           </motion.div>
 
-          {/* Bottom Accent Line */}
-          <motion.div
-            initial={{ scaleX: 0 }}
-            whileInView={{ scaleX: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.3 }}
-            className="w-full h-px bg-gradient-to-r from-transparent via-gray-800 to-transparent mt-20 origin-center"
-          ></motion.div>
-        </div>
-      </section>
-    </>
+        {/* Bottom Accent Line */}
+        <motion.div
+          initial={{ scaleX: 0 }}
+          whileInView={{ scaleX: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="w-full h-px bg-gradient-to-r from-transparent via-gray-800 to-transparent mt-20 origin-center"
+        ></motion.div>
+      </div>
+    </section>
   );
 }

@@ -1,9 +1,10 @@
 import { Montserrat } from "next/font/google";
 import "./globals.css";
 import { metadata } from "./metadata";
-import ClientLayout from "./client-layout";
 import React from "react";
 import { Providers } from "./providers";
+import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 // Replace Inter with Montserrat
 const montserrat = Montserrat({
@@ -22,7 +23,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   const siteDescription = "Mike Machage's portfolio containing his projects, blog posts, resume and contact information.";
-  const siteUrl = "https://personal-website-chi-vert-57.vercel.app";
+  const siteUrl = "https://mikemachage.tech";
 
   return (
     <html lang="en" suppressHydrationWarning>
@@ -75,9 +76,11 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${montserrat.className} ${montserrat.variable}` } suppressHydrationWarning={true}>
+      <body className={`${montserrat.className} ${montserrat.variable}`} suppressHydrationWarning={true}>
         <Providers>
-          <ClientLayout>{children}</ClientLayout>
+          {children}
+          <Analytics />
+          <SpeedInsights />
         </Providers>
       </body>
     </html>
