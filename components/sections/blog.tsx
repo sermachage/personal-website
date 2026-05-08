@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { ExternalLink, Calendar } from "lucide-react";
 import { useState, useEffect } from "react";
+ 
 
 // API route
 interface MediumArticle {

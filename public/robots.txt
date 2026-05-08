@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: http://personal-website-chi-vert-57.vercel.app
+Host: https://mikemachage.tech
 
 # Sitemaps
-Sitemap: http://personal-website-chi-vert-57.vercel.app/sitemap.xml
+Sitemap: https://mikemachage.tech/sitemap.xml
